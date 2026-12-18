@@ -1,7 +1,18 @@
 {
   "name": "temperature",
-  "version": "0.1.0",
+  "version": "1.0.0",
+  "description": "Interactive React 18 thermostat control app with derived thermal zones, Celsius/Fahrenheit toggle, presets, and automated tests",
   "private": true,
+  "author": "Shobhit Kumar",
+  "license": "MIT",
+  "homepage": "https://radiant-narwhal-03216f.netlify.app/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shobhitkmr1/Temperature_Control_App.git"
+  },
+  "bugs": {
+    "url": "https://github.com/shobhitkmr1/Temperature_Control_App/issues"
+  },
   "dependencies": {
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^13.4.0",
